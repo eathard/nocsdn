@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Block CSDN",
+  "version": "1.0",
+  "description": "Block CSDN, 文心智能体, 文心快码, 广告 in Baidu search",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://www.baidu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
